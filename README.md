@@ -11,18 +11,33 @@ call-me-maybe/
 │   ├── __main__.py
 │   ├── cli.py
 │   ├── models.py
-│   ├── loader.py
-│   ├── llm.py
-│   ├── tokenizer.py
-│   ├── grammar.py
-│   ├── decoder.py
-│   ├── validator.py
-│   └── engine.py
+│   ├── engine.py
+│   ├── errors.py
+│   ├── llm/
+│   │   ├── adapter.py
+│   │   └── registry.py
+│   ├── tokenizer/
+│   │   ├── vocabulary.py
+│   │   ├── encoder.py
+│   │   └── decoder.py
+│   ├── grammar/
+│   │   ├── compiler.py
+│   │   ├── state.py
+│   │   └── primitives.py
+│   ├── generation/
+│   │   ├── decoder.py
+│   │   ├── masking.py
+│   │   ├── cache.py
+│   │   └── recovery.py
+│   ├── validation/
+│   │   ├── schema.py
+│   │   └── output.py
+│   └── visualization/
+│       └── trace.py
 ├── llm_sdk/
+├── tests/
 ├── data/
 │   └── input/
-│       ├── functions_definition.json
-│       └── function_calling_tests.json
 ├── pyproject.toml
 ├── uv.lock
 ├── Makefile
