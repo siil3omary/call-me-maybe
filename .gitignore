@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments & uv
+.venv/
+venv/
+.uv/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Generated outputs & model caches
+data/output/
+.cache/
+*.log
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
